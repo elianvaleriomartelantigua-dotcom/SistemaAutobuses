@@ -1,0 +1,15 @@
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\bin\Debug\net10.0\Datos.deps.json
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\bin\Debug\net10.0\Datos.dll
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\bin\Debug\net10.0\Datos.pdb
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\bin\Debug\net10.0\Entidades.dll
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\bin\Debug\net10.0\Entidades.pdb
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\obj\Debug\net10.0\Datos.csproj.AssemblyReference.cache
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\obj\Debug\net10.0\Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\obj\Debug\net10.0\Datos.AssemblyInfoInputs.cache
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\obj\Debug\net10.0\Datos.AssemblyInfo.cs
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\obj\Debug\net10.0\Datos.csproj.CoreCompileInputs.cache
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\obj\Debug\net10.0\Datos.csproj.Up2Date
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\obj\Debug\net10.0\Datos.dll
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\obj\Debug\net10.0\refint\Datos.dll
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\obj\Debug\net10.0\Datos.pdb
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Datos\obj\Debug\net10.0\ref\Datos.dll

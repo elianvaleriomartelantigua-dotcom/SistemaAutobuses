@@ -1,0 +1,17 @@
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\bin\Debug\net10.0\Negocio.deps.json
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\bin\Debug\net10.0\Negocio.dll
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\bin\Debug\net10.0\Negocio.pdb
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\bin\Debug\net10.0\Datos.dll
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\bin\Debug\net10.0\Entidades.dll
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\bin\Debug\net10.0\Datos.pdb
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\bin\Debug\net10.0\Entidades.pdb
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\obj\Debug\net10.0\Negocio.csproj.AssemblyReference.cache
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\obj\Debug\net10.0\Negocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\obj\Debug\net10.0\Negocio.AssemblyInfoInputs.cache
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\obj\Debug\net10.0\Negocio.AssemblyInfo.cs
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\obj\Debug\net10.0\Negocio.csproj.CoreCompileInputs.cache
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\obj\Debug\net10.0\Negocio.csproj.Up2Date
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\obj\Debug\net10.0\Negocio.dll
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\obj\Debug\net10.0\refint\Negocio.dll
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\obj\Debug\net10.0\Negocio.pdb
+C:\Users\hoeli\OneDrive\Desktop\Tareas VSCode\proyectofinal\Negocio\obj\Debug\net10.0\ref\Negocio.dll
